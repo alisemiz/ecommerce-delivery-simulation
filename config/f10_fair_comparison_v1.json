@@ -1,0 +1,12 @@
+{
+  "version": "F10-fair-v1",
+  "source": "F10I-v1 frozen training folds and M0/M1",
+  "replications": 30,
+  "service_stream_offset": 120000,
+  "arrival_stream_offset": 2200000,
+  "arrival_method": "F06 empirical interarrival inversion on the same mature historical pool, first gap zero",
+  "interval": "paired two-sided nominal 95 percent Student t",
+  "evaluation": "training-only chronological folds from f10_improvement_v1.json",
+  "schedules": ["observed", "generated", "bounded"],
+  "bounded_sensitivity": "Rescale each generated cumulative gap sequence to the known fold boundaries, ending one second before the end. Added after observing out-of-window generated queries."
+}

@@ -1,0 +1,15 @@
+{
+  "version": "F10I-M4-v1",
+  "models": ["M0", "M1", "M4"],
+  "minimum_group_size": 200,
+  "replications": 30,
+  "service_stream_offset": 120000,
+  "selection": "Use the F10I-v1 nine normalized metric errors per fold. Minimize mean fold score plus 0.25 times sample SD. Within 2 percent of the minimum prefer M0, then M1, then M4.",
+  "stability_penalty": 0.25,
+  "near_tie_fraction": 0.02,
+  "tie_order": ["M0", "M1", "M4"],
+  "fallback": ["quarter_state", "quarter", "global"],
+  "availability": "Purchase and delivery strictly before fold origin. Evaluation purchases in fold and delivery strictly before final cutoff.",
+  "external": "Freeze winner and available pool before one evaluation on the previously inspected holdout. No retuning.",
+  "platform_state": "For M4 simulation, draw state from the available historical purchase-quarter pool with an additional Park-Miller stream starting at offset 3000000; fallback to global when the quarter has fewer than 200 records. Preserve F06 arrivals and service states."
+}

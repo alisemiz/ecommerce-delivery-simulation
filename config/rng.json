@@ -1,0 +1,25 @@
+{
+  "schema_version": "F05-v1",
+  "algorithm": "Park-Miller minimal standard LCG",
+  "multiplier": 16807,
+  "increment": 0,
+  "modulus": 2147483647,
+  "initial_seed": 1,
+  "uniform_mapping": "U_i = X_i / m, excluding initial seed",
+  "valid_seed_range": [1, 2147483646],
+  "ks_sample_size": 1000,
+  "alpha": 0.05,
+  "ks_alternative": "two-sided",
+  "ks_pvalue_method": "scipy.stats.kstest(method='exact')",
+  "ks_primary_decision_rule": "REJECTED if p < alpha; NOT_REJECTED otherwise",
+  "reference_states": {
+    "first_ten": [16807, 282475249, 1622650073, 984943658, 1144108930, 470211272, 101027544, 1457850878, 1458777923, 2007237709],
+    "thousandth": 522329230
+  },
+  "precision_policy": "Integer states exact; no intermediate rounding; CSV float values use 17 significant digits",
+  "limitations": [
+    "Deterministic pseudorandom sequence",
+    "Uniform KS is a nominal marginal diagnostic under an IID assumption",
+    "No independence or cryptographic security guarantee"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "dataset_name": "Brazilian E-Commerce Public Dataset by Olist",
+  "publisher": "Olist",
+  "source_url": "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce",
+  "metadata_url": "https://www.kaggle.com/api/v1/datasets/view/olistbr/brazilian-ecommerce",
+  "download_url": "https://www.kaggle.com/api/v1/datasets/download/olistbr/brazilian-ecommerce/olist_orders_dataset.csv?datasetVersionNumber=2",
+  "dataset_version": 2,
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_verification_status": "VERIFIED_KAGGLE_METADATA_AND_DATASET_PAGE",
+  "retrieval_method": "Official public Kaggle dataset-file API; single-entry ZIP; CRC test passed; only the named CSV extracted",
+  "retrieved_at_utc": "2026-12-11T23:37:23Z",
+  "retrieval_time_basis": "Raw CSV creation time immediately after extraction; download preceded this timestamp",
+  "file_name": "olist_orders_dataset.csv",
+  "relative_path": "data/raw/olist_orders_dataset.csv",
+  "file_size_bytes": 17654914,
+  "sha256": "8df58ef3d2d7e9944010f7beecd9b75367f5588ec6e3c91cec19ae3345ef9ecf",
+  "download_archive_size_bytes": 7080364,
+  "download_archive_sha256": "3fbb7ac9469098e4e216f3b555d3aa1de543266fd1bcccb5a8c02d6240025692",
+  "row_count": 99441,
+  "column_count": 8,
+  "encoding": "utf-8",
+  "delimiter": ",",
+  "columns": [
+    "order_id",
+    "customer_id",
+    "order_status",
+    "order_purchase_timestamp",
+    "order_approved_at",
+    "order_delivered_carrier_date",
+    "order_delivered_customer_date",
+    "order_estimated_delivery_date"
+  ],
+  "verification_status": "VERIFIED_OFFICIAL_DOWNLOAD_AND_RAW_CSV",
+  "limitations": [
+    "Kaggle metadata did not provide a published checksum for this specific CSV; the SHA-256 records locally retrieved bytes rather than matching an upstream checksum.",
+    "The source's CC BY-NC-SA 4.0 terms require attribution, noncommercial use, and share-alike when applicable; raw CSV redistribution is not assumed for Git or submission.",
+    "Timestamp strings contain no source timezone information. No timezone was inferred.",
+    "F01 profiled raw records only; no cohort selection, cleaning, split, or delivery-time derivation was performed."
+  ]
+}

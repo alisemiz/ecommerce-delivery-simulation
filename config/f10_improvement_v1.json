@@ -1,0 +1,25 @@
+{
+  "version": "F10I-v1",
+  "folds": [
+    ["2017-10-01", "2017-12-01"],
+    ["2017-12-01", "2018-02-01"],
+    ["2018-02-01", "2018-04-01"],
+    ["2018-04-01", "2018-05-27 19:47:43"]
+  ],
+  "final_cutoff": "2018-05-27 19:47:43",
+  "minimum_group_size": 200,
+  "half_life_days": 90,
+  "replications": 30,
+  "lcg": {"a": 16807, "m": 2147483647, "seed": 1, "offset": 120000},
+  "metrics": ["mean_total_h", "median_total_h", "p90_total_h", "p95_total_h", "mean_pre_h", "mean_transit_h", "mean_late_h", "on_time_rate", "ecdf_d"],
+  "duration_error_scale_pct": 15,
+  "duration_denominator_floor_h": 1,
+  "rate_error_scale_pp": 5,
+  "ecdf_error_scale": 0.1,
+  "stability_penalty": 0.25,
+  "near_tie_fraction": 0.02,
+  "tie_order": ["M0", "M3", "M1", "M2"],
+  "selection": "Minimum mean normalized error plus 0.25 times sample SD across folds. Within 2% of the minimum prefer the first model in tie_order.",
+  "availability": "Training labels require delivery_timestamp strictly before each cutoff. Internal evaluation labels must be available before final_cutoff.",
+  "external_policy": "Freeze selection and parameters before one evaluation on the previously inspected held-out cohort. No tuning from external results."
+}

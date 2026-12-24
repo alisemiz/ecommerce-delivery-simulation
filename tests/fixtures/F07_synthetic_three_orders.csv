@@ -1,0 +1,4 @@
+repeat_id,order_index,sim_id,u_arrival,u_pre,u_transit,u_promised,gap_h,arrival_h,pre_base_h,transit_base_h,promised_h
+0,1,SYN-1,0.5,0.5,0.5,0.5,0,0,2,3,6
+0,2,SYN-2,0.5,0.5,0.5,0.5,1,1,4,2,5
+0,3,SYN-3,0.5,0.5,0.5,0.5,2,3,1,1,2

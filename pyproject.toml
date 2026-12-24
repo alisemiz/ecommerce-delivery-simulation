@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "delivery-sim"
+version = "0.1.0"
+description = "E-ticaret teslimat süreçlerinin ayrık olay simülasyonu"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy==2.5.5", "pandas==3.1.2", "scipy==1.18.1", "matplotlib==3.11.2",
+  "simpy==4.1.2", "openpyxl==3.1.5", "lxml==6.2.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "ruff==0.17.7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/delivery_sim/improvement.py" = ["E501"]

@@ -1,0 +1,781 @@
+{
+  "alpha": 0.05,
+  "arrival_model": {
+    "joint_index_column": null,
+    "model": "empirical"
+  },
+  "candidate_results": [
+    {
+      "aic": -128644.19263887122,
+      "bic": -128625.71003796755,
+      "candidate": "exponential",
+      "comparison_group": "full_mixed",
+      "delta_aic": 25608.6101032094,
+      "fit_status": "SUCCESS",
+      "fitting_sample": "full_mixed",
+      "fixed_parameters": {
+        "loc": 0
+      },
+      "free_parameter_count": 2,
+      "inverse_cdf_method": "SciPy ppf; zero atom threshold first",
+      "log_likelihood": 64324.09631943561,
+      "n": 76214,
+      "n_positive": 75794,
+      "negative_probability": 0.0,
+      "p0": 0.005510798540950481,
+      "parameter_names": [
+        "scale",
+        "rate"
+      ],
+      "parameters": {
+        "rate": 6.573305396340527,
+        "scale": 0.15213046400623914
+      },
+      "positive_log_likelihood": 66927.37613107543,
+      "selection_status": "NOT_SELECTED",
+      "support": "nonnegative_with_atom",
+      "test_status": "REJECTED",
+      "variable": "interarrival_h",
+      "warnings": [],
+      "zero_count": 420
+    },
+    {
+      "aic": -143540.54961275004,
+      "bic": -143512.82571139454,
+      "candidate": "gamma",
+      "comparison_group": "full_mixed",
+      "delta_aic": 10712.25312933058,
+      "fit_status": "SUCCESS",
+      "fitting_sample": "full_mixed",
+      "fixed_parameters": {
+        "loc": 0
+      },
+      "free_parameter_count": 3,
+      "inverse_cdf_method": "SciPy ppf; zero atom threshold first",
+      "log_likelihood": 71773.27480637502,
+      "n": 76214,
+      "n_positive": 75794,
+      "negative_probability": 0.0,
+      "p0": 0.005510798540950481,
+      "parameter_names": [
+        "shape",
+        "scale",
+        "rate"
+      ],
+      "parameters": {
+        "rate": 4.021004049394687,
+        "scale": 0.24869410418786764,
+        "shape": 0.6117172118053803
+      },
+      "positive_log_likelihood": 74376.55461801484,
+      "selection_status": "NOT_SELECTED",
+      "support": "nonnegative_with_atom",
+      "test_status": "REJECTED",
+      "variable": "interarrival_h",
+      "warnings": [],
+      "zero_count": 420
+    },
+    {
+      "aic": -154252.80274208062,
+      "bic": -154225.07884072512,
+      "candidate": "lognormal",
+      "comparison_group": "full_mixed",
+      "delta_aic": 0.0,
+      "fit_status": "SUCCESS",
+      "fitting_sample": "full_mixed",
+      "fixed_parameters": {
+        "loc": 0
+      },
+      "free_parameter_count": 3,
+      "inverse_cdf_method": "SciPy ppf; zero atom threshold first",
+      "log_likelihood": 77129.40137104031,
+      "n": 76214,
+      "n_positive": 75794,
+      "negative_probability": 0.0,
+      "p0": 0.005510798540950481,
+      "parameter_names": [
+        "mu",
+        "sigma",
+        "scale"
+      ],
+      "parameters": {
+        "mu": -2.890216052961308,
+        "scale": 0.05556420650319441,
+        "sigma": 1.5209146741895758
+      },
+      "positive_log_likelihood": 79732.68118268013,
+      "selection_status": "NOT_SELECTED",
+      "support": "nonnegative_with_atom",
+      "test_status": "REJECTED",
+      "variable": "interarrival_h",
+      "warnings": [],
+      "zero_count": 420
+    },
+    {
+      "aic": -151838.26929367462,
+      "bic": -151810.54539231912,
+      "candidate": "weibull",
+      "comparison_group": "full_mixed",
+      "delta_aic": 2414.5334484060004,
+      "fit_status": "SUCCESS",
+      "fitting_sample": "full_mixed",
+      "fixed_parameters": {
+        "loc": 0
+      },
+      "free_parameter_count": 3,
+      "inverse_cdf_method": "SciPy ppf; zero atom threshold first",
+      "log_likelihood": 75922.13464683731,
+      "n": 76214,
+      "n_positive": 75794,
+      "negative_probability": 0.0,
+      "p0": 0.005510798540950481,
+      "parameter_names": [
+        "shape",
+        "scale"
+      ],
+      "parameters": {
+        "scale": 0.11422445760888361,
+        "shape": 0.7099123800115379
+      },
+      "positive_log_likelihood": 78525.41445847713,
+      "selection_status": "NOT_SELECTED",
+      "support": "nonnegative_with_atom",
+      "test_status": "REJECTED",
+      "variable": "interarrival_h",
+      "warnings": [],
+      "zero_count": 420
+    },
+    {
+      "aic": 75095.11594921157,
+      "bic": 75113.59855011523,
+      "candidate": "normal",
+      "comparison_group": "full_continuous_normal_comparison",
+      "delta_aic": 0.0,
+      "fit_status": "SUCCESS",
+      "fitting_sample": "full_normal_comparison",
+      "fixed_parameters": {},
+      "free_parameter_count": 2,
+      "inverse_cdf_method": "SciPy ppf",
+      "log_likelihood": -37545.557974605785,
+      "n": 76214,
+      "n_positive": 75794,
+      "negative_probability": 0.3512169386016817,
+      "p0": 0.0,
+      "parameter_names": [
+        "mu",
+        "sigma"
+      ],
+      "parameters": {
+        "mu": 0.15129210366715942,
+        "sigma": 0.39601420968277495
+      },
+      "positive_log_likelihood": -37545.557974605785,
+      "selection_status": "NOT_SELECTED",
+      "support": "real",
+      "test_status": "REJECTED",
+      "variable": "interarrival_h",
+      "warnings": [],
+      "zero_count": 420
+    },
+    {
+      "aic": 820378.7003058633,
+      "bic": 820387.941619436,
+      "candidate": "exponential",
+      "comparison_group": "full_continuous",
+      "delta_aic": 7947.5749737769365,
+      "fit_status": "SUCCESS",
+      "fitting_sample": "full_positive",
+      "fixed_parameters": {
+        "loc": 0
+      },
+      "free_parameter_count": 1,
+      "inverse_cdf_method": "SciPy ppf",
+      "log_likelihood": -410188.35015293164,
+      "n": 76215,
+      "n_positive": 76215,
+      "negative_probability": 0.0,
+      "p0": 0.0,
+      "parameter_names": [
+        "scale",
+        "rate"
+      ],
+      "parameters": {
+        "rate": 0.012500460844409452,
+        "scale": 79.99705070451282
+      },
+      "positive_log_likelihood": -410188.35015293164,
+      "selection_status": "NOT_SELECTED",
+      "support": "positive",
+      "test_status": "REJECTED",
+      "variable": "pre_carrier_h",
+      "warnings": [],
+      "zero_count": 0
+    },
+    {
+      "aic": 814550.5358348312,
+      "bic": 814569.0184619765,
+      "candidate": "gamma",
+      "comparison_group": "full_continuous",
+      "delta_aic": 2119.4105027448386,
+      "fit_status": "SUCCESS",
+      "fitting_sample": "full_positive",
+      "fixed_parameters": {
+        "loc": 0
+      },
+      "free_parameter_count": 2,
+      "inverse_cdf_method": "SciPy ppf",
+      "log_likelihood": -407273.2679174156,
+      "n": 76215,
+      "n_positive": 76215,
+      "negative_probability": 0.0,
+      "p0": 0.0,
+      "parameter_names": [
+        "shape",
+        "scale",
+        "rate"
+      ],
+      "parameters": {
+        "rate": 0.018159958129923447,
+        "scale": 55.06620625695327,
+        "shape": 1.4527430913113157
+      },
+      "positive_log_likelihood": -407273.2679174156,
+      "selection_status": "NOT_SELECTED",
+      "support": "positive",
+      "test_status": "REJECTED",
+      "variable": "pre_carrier_h",
+      "warnings": [],
+      "zero_count": 0
+    },
+    {
+      "aic": 812431.1253320863,
+      "bic": 812449.6079592317,
+      "candidate": "lognormal",
+      "comparison_group": "full_continuous",
+      "delta_aic": 0.0,
+      "fit_status": "SUCCESS",
+      "fitting_sample": "full_positive",
+      "fixed_parameters": {
+        "loc": 0
+      },
+      "free_parameter_count": 2,
+      "inverse_cdf_method": "SciPy ppf",
+      "log_likelihood": -406213.5626660432,
+      "n": 76215,
+      "n_positive": 76215,
+      "negative_probability": 0.0,
+      "p0": 0.0,
+      "parameter_names": [
+        "mu",
+        "sigma",
+        "scale"
+      ],
+      "parameters": {
+        "mu": 3.9998993532745417,
+        "scale": 54.592655184651214,
+        "sigma": 0.9148451912399
+      },
+      "positive_log_likelihood": -406213.5626660432,
+      "selection_status": "NOT_SELECTED",
+      "support": "positive",
+      "test_status": "REJECTED",
+      "variable": "pre_carrier_h",
+      "warnings": [],
+      "zero_count": 0
+    },
+    {
+      "aic": 817472.6931073151,
+      "bic": 817491.1757344605,
+      "candidate": "weibull",
+      "comparison_group": "full_continuous",
+      "delta_aic": 5041.567775228759,
+      "fit_status": "SUCCESS",
+      "fitting_sample": "full_positive",
+      "fixed_parameters": {
+        "loc": 0
+      },
+      "free_parameter_count": 2,
+      "inverse_cdf_method": "SciPy ppf",
+      "log_likelihood": -408734.34655365755,
+      "n": 76215,
+      "n_positive": 76215,
+      "negative_probability": 0.0,
+      "p0": 0.0,
+      "parameter_names": [
+        "shape",
+        "scale"
+      ],
+      "parameters": {
+        "scale": 84.72340249131067,
+        "shape": 1.156176689947587
+      },
+      "positive_log_likelihood": -408734.34655365755,
+      "selection_status": "NOT_SELECTED",
+      "support": "positive",
+      "test_status": "REJECTED",
+      "variable": "pre_carrier_h",
+      "warnings": [],
+      "zero_count": 0
+    },
+    {
+      "aic": 892642.866748765,
+      "bic": 892661.3493759104,
+      "candidate": "normal",
+      "comparison_group": "full_continuous",
+      "delta_aic": 80211.74141667865,
+      "fit_status": "SUCCESS",
+      "fitting_sample": "full_normal_comparison",
+      "fixed_parameters": {},
+      "free_parameter_count": 2,
+      "inverse_cdf_method": "SciPy ppf",
+      "log_likelihood": -446319.4333743825,
+      "n": 76215,
+      "n_positive": 76215,
+      "negative_probability": 0.17198180296107085,
+      "p0": 0.0,
+      "parameter_names": [
+        "mu",
+        "sigma"
+      ],
+      "parameters": {
+        "mu": 79.99705070451282,
+        "sigma": 84.53106595867186
+      },
+      "positive_log_likelihood": -446319.4333743825,
+      "selection_status": "NOT_SELECTED",
+      "support": "real",
+      "test_status": "REJECTED",
+      "variable": "pre_carrier_h",
+      "warnings": [],
+      "zero_count": 0
+    },
+    {
+      "aic": 990397.0813121333,
+      "bic": 990415.5639392787,
+      "candidate": "exponential",
+      "comparison_group": "full_mixed",
+      "delta_aic": 8988.316442485782,
+      "fit_status": "SUCCESS",
+      "fitting_sample": "full_mixed",
+      "fixed_parameters": {
+        "loc": 0
+      },
+      "free_parameter_count": 2,
+      "inverse_cdf_method": "SciPy ppf; zero atom threshold first",
+      "log_likelihood": -495196.5406560667,
+      "n": 76215,
+      "n_positive": 76210,
+      "negative_probability": 0.0,
+      "p0": 6.5603883749918e-05,
+      "parameter_names": [
+        "scale",
+        "rate"
+      ],
+      "parameters": {
+        "rate": 0.004098673059837567,
+        "scale": 243.98140212716322
+      },
+      "positive_log_likelihood": -495143.3814417787,
+      "selection_status": "NOT_SELECTED",
+      "support": "nonnegative_with_atom",
+      "test_status": "REJECTED",
+      "variable": "transit_h",
+      "warnings": [],
+      "zero_count": 5
+    },
+    {
+      "aic": 981408.7648696476,
+      "bic": 981436.4888103657,
+      "candidate": "gamma",
+      "comparison_group": "full_mixed",
+      "delta_aic": 0.0,
+      "fit_status": "SUCCESS",
+      "fitting_sample": "full_mixed",
+      "fixed_parameters": {
+        "loc": 0
+      },
+      "free_parameter_count": 3,
+      "inverse_cdf_method": "SciPy ppf; zero atom threshold first",
+      "log_likelihood": -490701.3824348238,
+      "n": 76215,
+      "n_positive": 76210,
+      "negative_probability": 0.0,
+      "p0": 6.5603883749918e-05,
+      "parameter_names": [
+        "shape",
+        "scale",
+        "rate"
+      ],
+      "parameters": {
+        "rate": 0.0065800971336674174,
+        "scale": 151.97344046540692,
+        "shape": 1.6054213248051041
+      },
+      "positive_log_likelihood": -490648.2232205358,
+      "selection_status": "NOT_SELECTED",
+      "support": "nonnegative_with_atom",
+      "test_status": "REJECTED",
+      "variable": "transit_h",
+      "warnings": [],
+      "zero_count": 5
+    },
+    {
+      "aic": 984530.8768177668,
+      "bic": 984558.6007584849,
+      "candidate": "lognormal",
+      "comparison_group": "full_mixed",
+      "delta_aic": 3122.1119481192436,
+      "fit_status": "SUCCESS",
+      "fitting_sample": "full_mixed",
+      "fixed_parameters": {
+        "loc": 0
+      },
+      "free_parameter_count": 3,
+      "inverse_cdf_method": "SciPy ppf; zero atom threshold first",
+      "log_likelihood": -492262.4384088834,
+      "n": 76215,
+      "n_positive": 76210,
+      "negative_probability": 0.0,
+      "p0": 6.5603883749918e-05,
+      "parameter_names": [
+        "mu",
+        "sigma",
+        "scale"
+      ],
+      "parameters": {
+        "mu": 5.154396752830175,
+        "scale": 173.19129807936721,
+        "sigma": 0.891594799064703
+      },
+      "positive_log_likelihood": -492209.2791945954,
+      "selection_status": "NOT_SELECTED",
+      "support": "nonnegative_with_atom",
+      "test_status": "REJECTED",
+      "variable": "transit_h",
+      "warnings": [],
+      "zero_count": 5
+    },
+    {
+      "aic": 983905.4046257441,
+      "bic": 983933.1285664622,
+      "candidate": "weibull",
+      "comparison_group": "full_mixed",
+      "delta_aic": 2496.639756096527,
+      "fit_status": "SUCCESS",
+      "fitting_sample": "full_mixed",
+      "fixed_parameters": {
+        "loc": 0
+      },
+      "free_parameter_count": 3,
+      "inverse_cdf_method": "SciPy ppf; zero atom threshold first",
+      "log_likelihood": -491949.70231287205,
+      "n": 76215,
+      "n_positive": 76210,
+      "negative_probability": 0.0,
+      "p0": 6.5603883749918e-05,
+      "parameter_names": [
+        "shape",
+        "scale"
+      ],
+      "parameters": {
+        "scale": 263.5780649939371,
+        "shape": 1.254506556557006
+      },
+      "positive_log_likelihood": -491896.54309858405,
+      "selection_status": "NOT_SELECTED",
+      "support": "nonnegative_with_atom",
+      "test_status": "REJECTED",
+      "variable": "transit_h",
+      "warnings": [],
+      "zero_count": 5
+    },
+    {
+      "aic": 1040197.2629109207,
+      "bic": 1040215.745538066,
+      "candidate": "normal",
+      "comparison_group": "full_continuous_normal_comparison",
+      "delta_aic": 0.0,
+      "fit_status": "SUCCESS",
+      "fitting_sample": "full_normal_comparison",
+      "fixed_parameters": {},
+      "free_parameter_count": 2,
+      "inverse_cdf_method": "SciPy ppf",
+      "log_likelihood": -520096.63145546033,
+      "n": 76215,
+      "n_positive": 76210,
+      "negative_probability": 0.1364852017107453,
+      "p0": 0.0,
+      "parameter_names": [
+        "mu",
+        "sigma"
+      ],
+      "parameters": {
+        "mu": 243.96539599962094,
+        "sigma": 222.54587420138796
+      },
+      "positive_log_likelihood": -520096.63145546033,
+      "selection_status": "NOT_SELECTED",
+      "support": "real",
+      "test_status": "REJECTED",
+      "variable": "transit_h",
+      "warnings": [],
+      "zero_count": 5
+    },
+    {
+      "aic": 1128065.8873647554,
+      "bic": 1128075.1286783281,
+      "candidate": "exponential",
+      "comparison_group": "full_continuous",
+      "delta_aic": 122442.26218968397,
+      "fit_status": "SUCCESS",
+      "fitting_sample": "full_positive",
+      "fixed_parameters": {
+        "loc": 0
+      },
+      "free_parameter_count": 1,
+      "inverse_cdf_method": "SciPy ppf",
+      "log_likelihood": -564031.9436823777,
+      "n": 76215,
+      "n_positive": 76215,
+      "negative_probability": 0.0,
+      "p0": 0.0,
+      "parameter_names": [
+        "scale",
+        "rate"
+      ],
+      "parameters": {
+        "rate": 0.0016606649028643337,
+        "scale": 602.1684436608425
+      },
+      "positive_log_likelihood": -564031.9436823777,
+      "selection_status": "NOT_SELECTED",
+      "support": "positive",
+      "test_status": "REJECTED",
+      "variable": "promised_h",
+      "warnings": [],
+      "zero_count": 0
+    },
+    {
+      "aic": 1005623.6251750714,
+      "bic": 1005642.1078022168,
+      "candidate": "gamma",
+      "comparison_group": "full_continuous",
+      "delta_aic": 0.0,
+      "fit_status": "SUCCESS",
+      "fitting_sample": "full_positive",
+      "fixed_parameters": {
+        "loc": 0
+      },
+      "free_parameter_count": 2,
+      "inverse_cdf_method": "SciPy ppf",
+      "log_likelihood": -502809.8125875357,
+      "n": 76215,
+      "n_positive": 76215,
+      "negative_probability": 0.0,
+      "p0": 0.0,
+      "parameter_names": [
+        "shape",
+        "scale",
+        "rate"
+      ],
+      "parameters": {
+        "rate": 0.01796821059245826,
+        "scale": 55.65384459706448,
+        "shape": 10.819889407830857
+      },
+      "positive_log_likelihood": -502809.8125875357,
+      "selection_status": "NOT_SELECTED",
+      "support": "positive",
+      "test_status": "REJECTED",
+      "variable": "promised_h",
+      "warnings": [],
+      "zero_count": 0
+    },
+    {
+      "aic": 1007120.4636297143,
+      "bic": 1007138.9462568597,
+      "candidate": "lognormal",
+      "comparison_group": "full_continuous",
+      "delta_aic": 1496.8384546429152,
+      "fit_status": "SUCCESS",
+      "fitting_sample": "full_positive",
+      "fixed_parameters": {
+        "loc": 0
+      },
+      "free_parameter_count": 2,
+      "inverse_cdf_method": "SciPy ppf",
+      "log_likelihood": -503558.23181485716,
+      "n": 76215,
+      "n_positive": 76215,
+      "negative_probability": 0.0,
+      "p0": 0.0,
+      "parameter_names": [
+        "mu",
+        "sigma",
+        "scale"
+      ],
+      "parameters": {
+        "mu": 6.353614800489152,
+        "scale": 574.5659007680383,
+        "sigma": 0.31177353832139254
+      },
+      "positive_log_likelihood": -503558.23181485716,
+      "selection_status": "NOT_SELECTED",
+      "support": "positive",
+      "test_status": "REJECTED",
+      "variable": "promised_h",
+      "warnings": [],
+      "zero_count": 0
+    },
+    {
+      "aic": 1016063.5599203766,
+      "bic": 1016082.042547522,
+      "candidate": "weibull",
+      "comparison_group": "full_continuous",
+      "delta_aic": 10439.934745305218,
+      "fit_status": "SUCCESS",
+      "fitting_sample": "full_positive",
+      "fixed_parameters": {
+        "loc": 0
+      },
+      "free_parameter_count": 2,
+      "inverse_cdf_method": "SciPy ppf",
+      "log_likelihood": -508029.7799601883,
+      "n": 76215,
+      "n_positive": 76215,
+      "negative_probability": 0.0,
+      "p0": 0.0,
+      "parameter_names": [
+        "shape",
+        "scale"
+      ],
+      "parameters": {
+        "scale": 666.8779749266894,
+        "shape": 3.2091612928446027
+      },
+      "positive_log_likelihood": -508029.7799601883,
+      "selection_status": "NOT_SELECTED",
+      "support": "positive",
+      "test_status": "REJECTED",
+      "variable": "promised_h",
+      "warnings": [],
+      "zero_count": 0
+    },
+    {
+      "aic": 1012009.982951004,
+      "bic": 1012028.4655781494,
+      "candidate": "normal",
+      "comparison_group": "full_continuous",
+      "delta_aic": 6386.357775932644,
+      "fit_status": "SUCCESS",
+      "fitting_sample": "full_normal_comparison",
+      "fixed_parameters": {},
+      "free_parameter_count": 2,
+      "inverse_cdf_method": "SciPy ppf",
+      "log_likelihood": -506002.991475502,
+      "n": 76215,
+      "n_positive": 76215,
+      "negative_probability": 0.0005661099270031587,
+      "p0": 0.0,
+      "parameter_names": [
+        "mu",
+        "sigma"
+      ],
+      "parameters": {
+        "mu": 602.1684436608425,
+        "sigma": 184.97371848980166
+      },
+      "positive_log_likelihood": -506002.991475502,
+      "selection_status": "NOT_SELECTED",
+      "support": "real",
+      "test_status": "REJECTED",
+      "variable": "promised_h",
+      "warnings": [],
+      "zero_count": 0
+    }
+  ],
+  "dependency_strategy": {
+    "alternative": "independent_marginals_sensitivity_only",
+    "base": "joint_empirical_service_triple",
+    "columns": [
+      "pre_carrier_h",
+      "transit_h",
+      "promised_h"
+    ],
+    "index_rule": "j=ceil(N*U_pre_carrier), one-based",
+    "pool_relative_path": "data/processed/F04_joint_service_pool.csv",
+    "pool_row_count": 76215,
+    "pool_sha256": "8f580b4b5772a44a4f455303c2720830fc657de7ba19f680cff2a60e88d906c0",
+    "same_row_index_for_all_three": true
+  },
+  "empirical_table_references": {
+    "all_variables": {
+      "path": "outputs/tables/F04_empirical_cdf.csv",
+      "row_count": 222841,
+      "sha256": "e0a04564aa62da8f1a36dd8908b351b53cedd2830a1fcdb86dc6d76db78d6736"
+    },
+    "inverse_rule": "x_(ceil(N*U)), U in (0,1), one-based, no interpolation"
+  },
+  "fitting_method": "individual MLE, positive loc=0",
+  "goodness_of_fit_policy": {
+    "alpha": 0.05,
+    "initial_conditional_bins": 15,
+    "merge_tie": "left",
+    "minimum_expected": 5,
+    "p_values": "nominal asymptotic after individual MLE"
+  },
+  "limitations": [
+    "delivered-only cohort",
+    "empirical pool cannot exceed observed maxima",
+    "serial and calendar nonstationarity",
+    "nominal chi-square p under MLE/bin estimation",
+    "validation not used in selection"
+  ],
+  "parameter_conventions": {
+    "exponential": "scale=theta=1/rate, loc=0",
+    "gamma": "shape=k, scale=theta=1/rate, loc=0",
+    "lognormal": "mu=ln(scale), sigma=shape, loc=0",
+    "normal": "mu, sigma; comparison only",
+    "weibull": "shape=k, scale=lambda, loc=0"
+  },
+  "random_input_consumption_contract": {
+    "base_consumed_unused": [
+      "U_transit",
+      "U_promised"
+    ],
+    "base_joint_row_uniform": "U_pre_carrier",
+    "first_order_arrival_uniform": "consumed_not_applied",
+    "order": [
+      "U_arrival",
+      "U_pre_carrier",
+      "U_transit",
+      "U_promised"
+    ],
+    "uniforms_per_order": 4
+  },
+  "schema_version": "F04-v1",
+  "selected_input_models": {
+    "interarrival_h": {
+      "joint_index_column": null,
+      "model": "empirical"
+    },
+    "pre_carrier_h": {
+      "joint_index_column": "joint_row_index_1_based",
+      "model": "joint_empirical"
+    },
+    "promised_h": {
+      "joint_index_column": "joint_row_index_1_based",
+      "model": "joint_empirical"
+    },
+    "transit_h": {
+      "joint_index_column": "joint_row_index_1_based",
+      "model": "joint_empirical"
+    }
+  },
+  "sla_policy": "promised_h is calendar-day promise; on_time iff total_h<promised_h",
+  "source_dataset_version": 2,
+  "technical_spec_sha256": "685c4eb5137aa878d6ea2c9fe4786e3acdf9e28c20ce02af18ae7f11dcc6c4de",
+  "time_unit": "hours",
+  "training_data_sha256": "18f2b3d03df13eccea308fb4d581bfeac0c3e2adb051ecf703e57061b8bd18a4",
+  "zero_mass_policy": "exact p0=n0/n atom; positive conditional fit; p0 fixed 0 if no zero"
+}

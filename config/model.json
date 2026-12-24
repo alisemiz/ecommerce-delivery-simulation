@@ -1,0 +1,54 @@
+{
+  "alpha": 0.05,
+  "analysis_window": {
+    "end": "2018-09-01 00:00:00",
+    "end_exclusive": true,
+    "start": "2017-02-01 00:00:00"
+  },
+  "cleaning_rules_version": "F02-C01-C05-v1",
+  "cohort": "order_status == delivered; valid purchase/carrier/delivery; purchase <= carrier <= delivery",
+  "data_source": {
+    "name": "Brazilian E-Commerce Public Dataset by Olist",
+    "raw_sha256": "8df58ef3d2d7e9944010f7beecd9b75367f5588ec6e3c91cec19ae3345ef9ecf",
+    "url": "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce",
+    "version": 2
+  },
+  "lcg": {
+    "a": 16807,
+    "c": 0,
+    "m": 2147483647,
+    "seed": 1
+  },
+  "orders_per_replication": 1000,
+  "preserve_zero_durations": true,
+  "repetitions": 30,
+  "scenarios": {
+    "S0": {
+      "pre_factor": 1.0,
+      "transit_factor": 1.0
+    },
+    "S1": {
+      "pre_factor": 0.8,
+      "transit_factor": 1.0
+    },
+    "S2": {
+      "pre_factor": 1.0,
+      "transit_factor": 0.8
+    },
+    "S3": {
+      "pre_factor": 0.8,
+      "transit_factor": 0.8
+    }
+  },
+  "selected_distributions": null,
+  "sla_policy": "estimated calendar day through 23:59:59; deadline next midnight; on_time when delivery < deadline",
+  "split_boundary": "2018-05-27 19:47:43",
+  "status": "preprocessed",
+  "time_unit": "hours",
+  "window_policy": {
+    "max_gap_days": 7.0,
+    "min_monthly": 1000,
+    "min_months": 6,
+    "min_share": 0.9
+  }
+}
